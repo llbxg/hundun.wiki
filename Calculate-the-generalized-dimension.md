@@ -117,7 +117,7 @@ Calculate the **information dimension** from the time series `u_seq`.
 There are no dimensional restrictions.   
 If the time series data is large, the calculation time will be **very long**.
 
-These calculation methods are based on the calculation methods of Grassberger and Procaccia [[1](), [2]()].   
+These calculation methods are based on the calculation methods of Grassberger and Procaccia [[1], [2]].   
 
 The correlation dimension (D2) is obtained by calculating the correlation integral ![C]. 
 
@@ -206,3 +206,7 @@ It will not be available after version `0.2`. Use [`calc_dimension_correlation`]
 
 [nu]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cnu
 [p_i]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+p_i
+
+[1]: https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#1-measuring-the-strangeness-of-strange-attractors
+
+[2]: https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#2-characterization-of-strange-attractors
