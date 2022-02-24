@@ -15,3 +15,5 @@ The hundun wiki is still **under construction.**
         * [Capacity Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_capacity)
         * [Information Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_information)
         * [Correlation Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_correlation)
+    * [Utils](https://github.com/llbxg/hundun/wiki/Exploration#utils)
+        * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
