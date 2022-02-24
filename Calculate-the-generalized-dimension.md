@@ -113,13 +113,13 @@ print(D_1)
 
 ![dev](https://img.shields.io/badge/in_dev_branch-blue)
 
-Calculate the **information dimension** from the time series `u_seq`. 
+Calculate the **correlation dimension** from the time series `u_seq`. 
 There are no dimensional restrictions.   
 If the time series data is large, the calculation time will be **very long**.
 
 These calculation methods are based on the calculation methods of Grassberger and Procaccia [[1], [2]].   
 
-The correlation dimension (D2) is obtained by calculating the correlation integral ![C]. 
+The correlation dimension (![D2]) is obtained by calculating the correlation integral ![C]. 
 
 ![C(\epsilon)=\frac{1}{N^2}\sum_{i, j}\theta(r-| x_i-x_j |)](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+C%28%5Cepsilon%29%3D%5Cfrac%7B1%7D%7BN%5E2%7D%5Csum_%7Bi%2C+j%7D%5Ctheta%28r-%7C+x_i-x_j+%7C%29)
 
