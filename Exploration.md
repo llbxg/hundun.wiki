@@ -2,3 +2,51 @@
     * [Capacity Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_capacity)
     * [Information Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_information)
     * [Correlation Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_correlation)
+
+<br>
+
+# Utils
+
+## `embedding`
+
+Generate a time series using the embedding dimension `D` and the time lag `L`.   
+Embedding uses the delayed coordinate system shown below.
+
+![\mathbf{x}(t)=(x(t), x(t+T), ..., x(t+(D-1)T))](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+%5Cmathbf%7Bx%7D%28t%29%3D%28x%28t%29%2C+x%28t%2BT%29%2C+...%2C+x%28t%2B%28D-1%29T%29%29)
+
+```python
+from hundun import embedding
+# ok -> from hundun.exploration import embedding
+```
+
+### Parameters
+* u_seq
+* T
+* D
+
+### Returns
+* e_seq
+
+### Example
+
+An example is shown using x in the three-dimensional time series (x, y, z) obtained from the Lorenz equation.   
+Fix it at `D=3` and draw while shifting `T` by 3.
+
+```python
+from hundun import Drawing
+from hundun.equations import Lorenz
+from hundun.exploration import embedding
+
+x_seq = Lorenz.get_u_seq(5000)[:, 0]
+
+d = Drawing(2, v:=4, three=True)
+for i in range(8):
+    s, T = divmod(i, v), i*3+1
+    e_seq = embedding(x_seq, T, 3)  # <- here
+    d[s].set_title(f'$T={T}$')
+    d[s].plot(e_seq[:, 0], e_seq[:, 1], e_seq[:, 2])
+d.show()
+```
+
+![]()
+![img:embedding_T](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/embedding_T.png)
