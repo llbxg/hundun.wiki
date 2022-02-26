@@ -17,3 +17,6 @@ The hundun wiki is still **under construction.**
         * [Correlation Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_correlation)
     * [Utils](https://github.com/llbxg/hundun/wiki/Exploration#utils)
         * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
+* [Equations](https://github.com/llbxg/hundun/wiki/Equations)
+* Utils
+    * [Drawing](https://github.com/llbxg/hundun/wiki/Drawing)
