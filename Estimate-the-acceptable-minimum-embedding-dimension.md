@@ -4,7 +4,7 @@ Estimate the acceptable minimum embedding dimension.
 ### `est_dimension_w_fnn`
 ![dev]
 
-Estimate the acceptable minimum embedding dimension using False Nearest Neighbors Algorithm [].   
+Estimate the acceptable minimum embedding dimension using **False Nearest Neighbors** Algorithm [[Kennel_1992]].   
 
 Select ![xk] appropriately from the embedded data with dimension ![d], find the closest tangent vector ![xn], and set the distance to ![Rkn]. It is embedded from 1 to `D_max`.
 Calculate the closest distance for all data. The points that satisfy the following two conditions are counted. ![Atol] (`threshold_A`) and ![Rtol] (`threshold_R`) are thresholds.   
@@ -57,7 +57,7 @@ print(D)
 
 #### Reference
 
-##### 1. Determining embedding dimension for phase-space reconstruction using a geometrical construction
+##### Determining embedding dimension for phase-space reconstruction using a geometrical construction
 (1992) Matthew B. Kennel, Reggie Brown, and Henry D. I. Abarbanel   
 DOI: 10.1103/PhysRevA.45.3403   
 
@@ -70,3 +70,5 @@ DOI: 10.1103/PhysRevA.45.3403
 [Atol]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+A_%7Btol%7D
 
 [dev]: https://img.shields.io/badge/in_dev_branch-blue
+
+[Kennel_1992]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#determining-embedding-dimension-for-phase-space-reconstruction-using-a-geometrical-construction
