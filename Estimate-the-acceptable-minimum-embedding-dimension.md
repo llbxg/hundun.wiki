@@ -2,6 +2,7 @@ Estimate the acceptable minimum embedding dimension.
 
 * [`est_dimension_w_fnn`](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_fnn)
 * [`est_dimension_w_afn`](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_afn)
+* [`est_dimension_w_wayland`](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_wayland)
 
 ### `est_dimension_w_fnn`
 ![dev]
@@ -128,6 +129,8 @@ DOI: 10.1016/S0167-2789(97)00118-8
 
 ### `est_dimension_w_wayland`
 ![dev]
+
+Estimate the dimension based on **Wayland** algolith.
 
 Find ![K] (`K`) closest tangent vectors for ![xt0] at a given time ![t0]. 
 These vectors are represented as ![xti] ![irange]. 
