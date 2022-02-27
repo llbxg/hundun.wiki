@@ -2,6 +2,9 @@
     * [Capacity Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_capacity)
     * [Information Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_information)
     * [Correlation Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_correlation)
+* [Estimate the acceptable minimum embedding dimension](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension)
+    * [False Nearest Neighbors Algorithm](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_fnn)
+    * [Averaged False Neighbors Algorithm](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_afn)
 * [Utils](https://github.com/llbxg/hundun/wiki/Exploration#utils)
     * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
 
