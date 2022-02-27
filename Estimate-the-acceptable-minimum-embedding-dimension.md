@@ -1,6 +1,7 @@
 Estimate the acceptable minimum embedding dimension.
 
-* [`est_dimension_w_fnn`]
+* [`est_dimension_w_fnn`](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_fnn)
+* [`est_dimension_w_afn`](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_afn)
 
 ### `est_dimension_w_fnn`
 ![dev]
