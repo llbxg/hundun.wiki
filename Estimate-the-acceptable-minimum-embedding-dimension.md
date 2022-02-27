@@ -1,5 +1,6 @@
 Estimate the acceptable minimum embedding dimension.
 
+* [`est_dimension_w_fnn`]
 
 ### `est_dimension_w_fnn`
 ![dev]
@@ -17,6 +18,9 @@ Calculate the closest distance for all data. The points that satisfy the followi
 Let the acceptable minimum embedding dimension be the first dimension below 1% (`threshold_percent`) in the percentages obtained for each embedded dimension.   
 
 By default, the actual calculation result is displayed. The point actually adopted is red. If you want to turn off the display, give `plot=False`.
+
+It is necessary to set the threshold appropriately, and it is difficult to adapt to unknown data. Different value of ![Rtol] and ![Atol] may lead to different result (`dimension`). AFF Algorithm ([`est_dimension_w_afn`]) is devised.
+
 
 ```python
 from hundun.exploration import est_dimension_w_fnn
@@ -53,13 +57,84 @@ print(D)
 3
 ```
 
-![img:embedding_T](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/est_dimension_w_fnn.png)
+![img:est_dimension_w_fnn](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/est_dimension_w_fnn.png)
 
 #### Reference
 
 ##### Determining embedding dimension for phase-space reconstruction using a geometrical construction
 (1992) Matthew B. Kennel, Reggie Brown, and Henry D. I. Abarbanel   
 DOI: 10.1103/PhysRevA.45.3403   
+
+##### The analysis of observed chaotic data in physical systems
+(1993) Abarbanel, Henry D. I. and Brown, Reggie and Sidorowich, John J. and Tsimring, Lev Sh   
+DOI: 10.1103/RevModPhys.65.1331   
+
+
+
+## `est_dimension_w_afn`
+![dev]
+
+Estimate the acceptable minimum embedding dimension using **Averaged False Neighbors** Algorithm [[Cao_1997]].   
+
+Calculate the distance ![Rkn] in the same way as FNN. However, it uses **maximum norm** instead of Euclidean distance.   
+Estimate the acceptable minimum embedding dimensions with reference to E1 and E2 obtained by calculation.   
+The first value at which E1 and E2 each exceed the threshold (`threshold_E1=0.9`, `threshold_E2=1`) is retrieved as the dimension.   
+
+```python
+from hundun.exploration import est_dimension_w_afn
+```
+
+#### Parameters
+* u_seq
+* T
+* D_max=10
+* threshold_E1=0.9
+* threshold_E2=1
+* plot=True
+* path_save_plot=None
+
+
+#### Returns
+* dimension_list: `List[int]`
+* E_list: `List[numpy.ndarray]`
+
+#### Example
+
+```python
+from hundun.equations import Lorenz
+from hundun.exploration import est_dimension_w_afn
+import numpy as np
+
+
+x_seq = Lorenz.get_u_seq(25000)[::5, 0]
+D, E_list = est_dimension_w_afn(x_seq, T=1)
+print(D)
+```
+
+```bash
+[4, 3]
+```
+
+![img:est_dimension_w_afn](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/est_dimension_w_afn.png)
+
+
+#### Reference
+
+##### Practical method for determining the minimum embedding dimension of a scalar time series
+(1997) Liangyue Cao   
+DOI: 10.1016/S0167-2789(97)00118-8   
+
+
+## `fnn`
+It will not be available after version 0.2. Use [`est_dimension_w_fnn`] instead.
+
+## `afn`
+It will not be available after version 0.2. Use [`est_dimension_w_afn`] instead.
+
+
+
+
+
 
 [xk]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+x%28k%29
 [xn]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+x%28n%29
@@ -72,3 +147,9 @@ DOI: 10.1103/PhysRevA.45.3403
 [dev]: https://img.shields.io/badge/in_dev_branch-blue
 
 [Kennel_1992]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#determining-embedding-dimension-for-phase-space-reconstruction-using-a-geometrical-construction
+
+[Cao_1997]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#practical-method-for-determining-the-minimum-embedding-dimension-of-a-scalar-time-series
+
+[`est_dimension_w_fnn`]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_fnn
+
+[`est_dimension_w_afn`]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_afn
