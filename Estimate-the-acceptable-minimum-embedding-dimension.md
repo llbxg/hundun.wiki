@@ -130,7 +130,7 @@ DOI: 10.1016/S0167-2789(97)00118-8
 ### `est_dimension_w_wayland`
 ![dev]
 
-Estimate the dimension based on **Wayland** algolith.
+Estimate the dimension based on **Wayland** Algorithm [Wayland_1993].
 
 Find ![K] (`K`) closest tangent vectors for ![xt0] at a given time ![t0]. 
 These vectors are represented as ![xti] ![irange]. 
@@ -229,6 +229,8 @@ It will not be available after version 0.2. Use [`est_dimension_w_afn`] instead.
 [Kennel_1992]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#determining-embedding-dimension-for-phase-space-reconstruction-using-a-geometrical-construction
 
 [Cao_1997]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#practical-method-for-determining-the-minimum-embedding-dimension-of-a-scalar-time-series
+
+[Wayland_1993]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#recognizing-determinism-in-a-time-series
 
 [`est_dimension_w_fnn`]: https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_fnn
 
