@@ -108,8 +108,8 @@ import numpy as np
 
 
 x_seq = Lorenz.get_u_seq(25000)[::5, 0]
-D, E_list = est_dimension_w_afn(x_seq, T=1)
-print(D)
+D_list, E_list = est_dimension_w_afn(x_seq, T=1)
+print(D_list)
 ```
 
 ```bash
@@ -126,10 +126,76 @@ print(D)
 DOI: 10.1016/S0167-2789(97)00118-8   
 
 
-## `fnn`
+### `est_dimension_w_wayland`
+![dev]
+
+Find ![K] (`K`) closest tangent vectors for ![xt0] at a given time ![t0]. 
+These vectors are represented as ![xti] ![irange]. 
+Using the vector after the ![tau] (`tau`) step elapses, ![v] is defined as follows.   
+
+![\mathbf{v}(t_i)=\mathbf{x}(t_i+\tau T) - \mathbf{x}(t_i)](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+%5Cmathbf%7Bv%7D%28t_i%29%3D%5Cmathbf%7Bx%7D%28t_i%2B%5Ctau+T%29+-+%5Cmathbf%7Bx%7D%28t_i%29)
+
+Calculate the variance of ![v] with the following equation.
+
+![E_{trans}=\frac{1}{K+1}\sum_{i=0}^{K}\frac{|\mathbf{v}(t_i)-\bar{\mathbf{v}}|}{|\bar{\mathbf{v}}|}](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+E_%7Btrans%7D%3D%5Cfrac%7B1%7D%7BK%2B1%7D%5Csum_%7Bi%3D0%7D%5E%7BK%7D%5Cfrac%7B%7C%5Cmathbf%7Bv%7D%28t_i%29-%5Cbar%7B%5Cmathbf%7Bv%7D%7D%7C%7D%7B%7C%5Cbar%7B%5Cmathbf%7Bv%7D%7D%7C%7D)
+
+![\mathbf{\bar{v}}=\frac{1}{K+1}\sum_{i=0}^{K}\mathbf{v}(t_i)](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+%5Cmathbf%7B%5Cbar%7Bv%7D%7D%3D%5Cfrac%7B1%7D%7BK%2B1%7D%5Csum_%7Bi%3D0%7D%5E%7BK%7D%5Cmathbf%7Bv%7D%28t_i%29)
+
+Randomly calculate ![Etrans] from `M=51` ![xt0] to find the median. 
+Do this `Q=10` times.   
+![medianE] is calculated in each embedded dimension and the minimum value is adopted as the dimension.
+
+
+```python
+from hundun.exploration import est_dimension_w_afn
+```
+
+#### Parameters
+* u_seq 
+* T
+* D_max=10
+* tau=5
+* K=4
+* Q=10
+* M=51
+* reshape=True
+* plot=True
+* path_save_plot=None
+
+#### Returns
+* D
+* median_e_trans_ave
+
+#### Example
+
+```python
+from hundun.equations import Lorenz
+from hundun.exploration import est_dimension_w_wayland
+
+
+x_seq = Lorenz.get_u_seq(25000)[::5, 0]
+D, median_e_trans_ave = est_dimension_w_wayland(x_seq, T=1)
+print(D)
+```
+
+```bash
+3
+```
+
+![img:est_dimension_w_wayland](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/est_dimension_w_wayland.png)
+
+
+#### Reference
+
+##### Recognizing determinism in a time series
+(1993) Wayland, Richard and Bromley, David and Pickett, Douglas and Passamante, Anthony   
+DOI: 10.1103/PhysRevLett.70.580   
+
+
+### `fnn`
 It will not be available after version 0.2. Use [`est_dimension_w_fnn`] instead.
 
-## `afn`
+### `afn`
 It will not be available after version 0.2. Use [`est_dimension_w_afn`] instead.
 
 
@@ -144,6 +210,16 @@ It will not be available after version 0.2. Use [`est_dimension_w_afn`] instead.
 [RA]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+R_A
 [Rtol]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+R_%7Btol%7D
 [Atol]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+A_%7Btol%7D
+
+[t0]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+t_0
+[xt0]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cmathbf%7Bx%7D%28t_0%29
+[xti]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+x%28t_i%29
+[irange]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%28i%3D0%2C+1%2C+...%2C+K%29
+[K]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+K
+[v]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cmathbf%7Bv%7D%28t_i%29
+[tau]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Ctau
+[Etrans]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+E_%7Btrans%7D
+[medianE]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cbar%7Bmedian%28E_%7Btrans%7D%29%7D
 
 [dev]: https://img.shields.io/badge/in_dev_branch-blue
 
