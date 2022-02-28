@@ -1,14 +1,13 @@
 Some equations have already been defined.
 
-* `Lorenz`
-* `Henon`
-* `Logistic`
+* [`Lorenz`]
+* [`Henon`]
+* [`Logistic`]
 
 ## `Lorenz`
 ### `__init__`
 
 `Lorenz` is a class that inherits from `Differential`.   
-A class of the famous **Lorenz equations**.
 
 ![\begin{array}{l}
     \dot{x}=s (y-x) \\
@@ -143,3 +142,7 @@ d.show()
 ##### Simple mathematical models with very complicated dynamics
 (1976) Robert M. May   
 DOI: 10.1038/261459a0   
+
+[`Lorenz`]: https://github.com/llbxg/hundun/wiki/Equations#lorenz
+[`Henon`]: https://github.com/llbxg/hundun/wiki/Equations#henon
+[`Logistic`]: https://github.com/llbxg/hundun/wiki/Equations#logistic
