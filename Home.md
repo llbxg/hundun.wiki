@@ -11,6 +11,9 @@ The hundun wiki is still **under construction.**
 
 * [Installation](https://github.com/llbxg/hundun/wiki/Installation)
 * [Exploration](https://github.com/llbxg/hundun/wiki/Exploration)
+    * [Estimate the time lag](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag)
+        * [Autocorrelation Function](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag#est_lag_w_acf)
+        * [Mutual Information](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag#est_lag_w_mi)
     * [Calculate the generalized dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension)
         * [Capacity Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_capacity)
         * [Information Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_information)
@@ -23,6 +26,7 @@ The hundun wiki is still **under construction.**
         * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
         * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
         * [Barrett's formula](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
+        * [Mutual information](https://github.com/llbxg/hundun/wiki/Exploration#mutual_info)
 
 * [Equations](https://github.com/llbxg/hundun/wiki/Equations)
 * Utils

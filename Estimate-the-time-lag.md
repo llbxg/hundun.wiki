@@ -1,12 +1,13 @@
 Estimate the time lag.
 
 * [`est_lag_w_acf`](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag#est_lag_w_acf)
+* [`est_lag_w_mi`](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag#est_lag_w_mi)
 
 
 ### `est_lag_w_acf`
 ![dev]
 
-Calculate the autocorrelation function ([`acf`]) from the time series data. Finds a point where the autocorrelation function can be considered 0.
+Calculate **the autocorrelation function** ([`acf`]) from the time series data. Finds a point where the autocorrelation function can be considered 0.
 
 The time lag is determined based on Bartlett's formula ([`bartlett`]). The value when it becomes smaller than B for the first time is adopted.
 

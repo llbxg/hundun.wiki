@@ -1,3 +1,6 @@
+* [Estimate the time lag](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag)
+    * [Autocorrelation Function](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag#est_lag_w_acf)
+    * [Mutual Information](https://github.com/llbxg/hundun/wiki/Estimate-the-time-lag#est_lag_w_mi)
 * [Calculate the generalized dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension)
     * [Capacity Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_capacity)
     * [Information Dimension](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_information)
