@@ -1,14 +1,16 @@
 Visualize time series data.
 
-* `show_recurrence_plot`
-* `calc_recurrence_plot`
-* `simple_threshold`
+* [`show_recurrence_plot`]
+* [`calc_recurrence_plot`]
+* [`simple_threshold`]
+
+## Recurrence Plot
 
 ### `show_recurrence_plot`
 
 Create Recurrence Plot (RP) [] from time series data. This function displays the RP.   
 Find the distance ![D] between two points on the orbit and draw according to the `rule`.
-The drawing rule uses the simplest one (`simple_threshold`).
+The drawing rule uses the simplest one ([`simple_threshold`]).
 
 This can be changed. The `rule` just takes a matrix and returns the matrix. `*params` and `**kargs` are the arguments to the `rule`.
 
@@ -70,7 +72,7 @@ DOI: 10.1209/0295-5075/4/9/004
 
 ### `calc_recurrence_plot`
 
-Unlike `show_recurrence_plot`, it returns only RP.
+Unlike [`show_recurrence_plot`], it returns only RP.
 
 ```python
 from hundun.exploration import calc_recurrence_plot
@@ -107,3 +109,8 @@ from hundun.exploration import simple_threshold
 [D]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+D%28i%2C+j%29
 [theta]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Ctheta
 [dev]: https://img.shields.io/badge/in_dev_branch-blue
+
+
+[`show_recurrence_plot`]: https://github.com/llbxg/hundun/wiki/Visualization#show_recurrence_plot
+[`calc_recurrence_plot`]: https://github.com/llbxg/hundun/wiki/Visualization#calc_recurrence_plot
+[`simple_threshold`]: https://github.com/llbxg/hundun/wiki/Visualization#simple_threshold
