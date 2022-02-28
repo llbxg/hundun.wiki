@@ -10,6 +10,7 @@
     * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
     * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
     * [Barrett's formula](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
+    * [Mutual information](https://github.com/llbxg/hundun/wiki/Exploration#mutual_info)
 
 <br>
 
@@ -18,6 +19,8 @@
 * [`embedding`](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
 * [`acf`](https://github.com/llbxg/hundun/wiki/Exploration#acf)
 * [`bartlett`](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
+* [`mutual_info`](https://github.com/llbxg/hundun/wiki/Exploration#mutual_info)
+
 
 ### `embedding`
 
@@ -118,7 +121,7 @@ from hundun.exploration import bartlett
 Calculate mutual information ![I] by creating a histogram. 
 Calculate from the following formula using information entropy.
 
-![I(\{x(t)\} \ ; \{x(t+\tau)\})=H(\{x(t)\} )+H(\{x(t+\tau)\} ) - H(H(\{x(t)\} ), H(\{x(t+\tau)\} ))](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+I%28%5C%7Bx%28t%29%5C%7D+%5C+%3B+%5C%7Bx%28t%2B%5Ctau%29%5C%7D%29%3DH%28%5C%7Bx%28t%29%5C%7D+%29%2BH%28%5C%7Bx%28t%2B%5Ctau%29%5C%7D+%29+-+H%28H%28%5C%7Bx%28t%29%5C%7D+%29%2C+H%28%5C%7Bx%28t%2B%5Ctau%29%5C%7D+%29%29)
+![I(\{x(t)\} \ ; \{x(t+\tau)\})=H(\{x(t)\} )+H(\{x(t+\tau)\} ) - H(\{x(t)\} , \{x(t+\tau)\} )](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+I%28%5C%7Bx%28t%29%5C%7D+%5C+%3B+%5C%7Bx%28t%2B%5Ctau%29%5C%7D%29%3DH%28%5C%7Bx%28t%29%5C%7D+%29%2BH%28%5C%7Bx%28t%2B%5Ctau%29%5C%7D+%29+-+H%28%5C%7Bx%28t%29%5C%7D+%2C+%5C%7Bx%28t%2B%5Ctau%29%5C%7D+%29)
 
 ```python
 from hundun.exploration import bartlett
