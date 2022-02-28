@@ -16,8 +16,8 @@
 ## Utils
 
 * [`embedding`](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
-* ['acf'](https://github.com/llbxg/hundun/wiki/Exploration#acf)
-* [bartlett](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
+* [`acf`](https://github.com/llbxg/hundun/wiki/Exploration#acf)
+* [`bartlett`](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
 
 ### `embedding`
 
@@ -101,6 +101,9 @@ Calculate ![B] using the standard deviation quantile ![z] in ![alpha].
 
 ![SE(seq_h)=\sqrt{\frac{1+2\sum_{i=1}^{h-1}{r_i^2}}{N}}](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+SE%28seq_h%29%3D%5Csqrt%7B%5Cfrac%7B1%2B2%5Csum_%7Bi%3D1%7D%5E%7Bh-1%7D%7Br_i%5E2%7D%7D%7BN%7D%7D)
 
+```python
+from hundun.exploration import bartlett
+```
 
 #### Parameters
 * seq
@@ -110,10 +113,30 @@ Calculate ![B] using the standard deviation quantile ![z] in ![alpha].
 * B: `numpy.ndarray`
 
 
+### `mutual_info`
+
+Calculate mutual information ![I] by creating a histogram. 
+Calculate from the following formula using information entropy.
+
+![I(\{x(t)\} \ ; \{x(t+\tau)\})=H(\{x(t)\} )+H(\{x(t+\tau)\} ) - H(H(\{x(t)\} ), H(\{x(t+\tau)\} ))](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+I%28%5C%7Bx%28t%29%5C%7D+%5C+%3B+%5C%7Bx%28t%2B%5Ctau%29%5C%7D%29%3DH%28%5C%7Bx%28t%29%5C%7D+%29%2BH%28%5C%7Bx%28t%2B%5Ctau%29%5C%7D+%29+-+H%28H%28%5C%7Bx%28t%29%5C%7D+%29%2C+H%28%5C%7Bx%28t%2B%5Ctau%29%5C%7D+%29%29)
+
+```python
+from hundun.exploration import bartlett
+```
+
+#### Parameters
+* u_seq
+* tau
+
+#### Returns
+* mi_seq: `numpy.ndarray`
+
+
 [gamma]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cgamma%28%5Ctau%29
 [rho]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Crho%28%5Ctau%29
 [B]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+B
 [alpha]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Calpha
 [z]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+z_%7B%5Calpha%7D
+[I]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+I%28%5C%7Bx%28t%29%5C%7D+%5C+%3B+%5C%7Bx%28t%2B%5Ctau%29%5C%7D%29
 
 [dev]: https://img.shields.io/badge/in_dev_branch-blue
