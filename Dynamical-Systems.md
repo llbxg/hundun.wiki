@@ -1,0 +1,1 @@
+You can create maps and equations by using `Difference` and `Differential` and analyze the created instance.
