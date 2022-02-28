@@ -29,7 +29,10 @@ The hundun wiki is still **under construction.**
         * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
         * [Barrett's formula](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
         * [Mutual information](https://github.com/llbxg/hundun/wiki/Exploration#mutual_info)
-
+* [Dynamical Systems](https://github.com/llbxg/hundun/wiki/Dynamical-Systems)
 * [Equations](https://github.com/llbxg/hundun/wiki/Equations)
+    * [Lorenz equation](https://github.com/llbxg/hundun/wiki/Equations#lorenz)
+    * [Henon map](https://github.com/llbxg/hundun/wiki/Equations#henon)
+    * [Logistic map](https://github.com/llbxg/hundun/wiki/Equations#logistic)
 * Utils
     * [Drawing](https://github.com/llbxg/hundun/wiki/Drawing)
