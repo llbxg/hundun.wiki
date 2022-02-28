@@ -8,7 +8,7 @@
     * [Wayland Algorithm](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_wayland)
 * [Utils](https://github.com/llbxg/hundun/wiki/Exploration#utils)
     * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
-    * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#the-autocorrelation-function)
+    * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
 
 <br>
 
@@ -83,5 +83,29 @@ from hundun.exploration import acf
 * rho_seq_list: `List[numpy.ndarray]`
 
 
+### `bartlett`
+
+Calculate the time series with Barrett's formula.   
+
+Calculate ![B] using the standard deviation quantile ![z] in ![alpha].
+
+![B=z_aSE(seq_h)](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+B%3Dz_aSE%28seq_h%29)
+
+![SE(seq_1)=\frac{1}{\sqrt{N}}](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+SE%28seq_1%29%3D%5Cfrac%7B1%7D%7B%5Csqrt%7BN%7D%7D)
+
+![SE(seq_h)=\sqrt{\frac{1+2\sum_{i=1}^{h-1}{r_i^2}}{N}}](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Cdisplaystyle+SE%28seq_h%29%3D%5Csqrt%7B%5Cfrac%7B1%2B2%5Csum_%7Bi%3D1%7D%5E%7Bh-1%7D%7Br_i%5E2%7D%7D%7BN%7D%7D)
+
+
+#### Parameters
+* seq
+* alpha=0.95
+
+#### Returns
+* B: `numpy.ndarray`
+
+
 [gamma]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Cgamma%28%5Ctau%29
 [rho]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Crho%28%5Ctau%29
+[B]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+B
+[alpha]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Calpha
+[z]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+z_%7B%5Calpha%7D
