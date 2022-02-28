@@ -9,10 +9,15 @@
 * [Utils](https://github.com/llbxg/hundun/wiki/Exploration#utils)
     * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
     * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
+    * [Barrett's formula](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
 
 <br>
 
 ## Utils
+
+* [`embedding`](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
+* ['acf'](https://github.com/llbxg/hundun/wiki/Exploration#acf)
+* [bartlett](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
 
 ### `embedding`
 
@@ -84,6 +89,7 @@ from hundun.exploration import acf
 
 
 ### `bartlett`
+![dev]
 
 Calculate the time series with Barrett's formula.   
 
@@ -109,3 +115,5 @@ Calculate ![B] using the standard deviation quantile ![z] in ![alpha].
 [B]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+B
 [alpha]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+%5Calpha
 [z]: https://render.githubusercontent.com/render/math?math=%5Ctextstyle+z_%7B%5Calpha%7D
+
+[dev]: https://img.shields.io/badge/in_dev_branch-blue

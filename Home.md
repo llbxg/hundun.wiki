@@ -21,6 +21,9 @@ The hundun wiki is still **under construction.**
         * [Wayland Algorithm](https://github.com/llbxg/hundun/wiki/Estimate-the-acceptable-minimum-embedding-dimension#est_dimension_w_wayland)
     * [Utils](https://github.com/llbxg/hundun/wiki/Exploration#utils)
         * [Embedding](https://github.com/llbxg/hundun/wiki/Exploration#embedding)
+        * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
+        * [Barrett's formula](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
+
 * [Equations](https://github.com/llbxg/hundun/wiki/Equations)
 * Utils
     * [Drawing](https://github.com/llbxg/hundun/wiki/Drawing)
