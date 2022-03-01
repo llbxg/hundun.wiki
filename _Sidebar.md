@@ -1,3 +1,5 @@
+### [hundun.wiki](https://github.com/llbxg/hundun/wiki)
+
 <details>
 <summary><a href="https://github.com/llbxg/hundun/wiki/Installation">Installation</a></summary>
 
