@@ -29,6 +29,8 @@ The hundun wiki is still **under construction.**
         * [The autocorrelation function](https://github.com/llbxg/hundun/wiki/Exploration#acf)
         * [Barrett's formula](https://github.com/llbxg/hundun/wiki/Exploration#bartlett)
         * [Mutual information](https://github.com/llbxg/hundun/wiki/Exploration#mutual_info)
+* [Lyapunov exponents](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents)
+    * [Calculate the Lyapunov exponents](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#calc_les)
 * [Dynamical Systems](https://github.com/llbxg/hundun/wiki/Dynamical-Systems)
     * [Systems](https://github.com/llbxg/hundun/wiki/Systems)
         * [Dynamical Systems](https://github.com/llbxg/hundun/wiki/Systems#dynamicalsystems)
