@@ -5,10 +5,8 @@ You can create maps and equations by using `Difference` and `Differential` and a
     * [Difference Equation](https://github.com/llbxg/hundun/wiki/Systems#difference)
     * [Differential Equation](https://github.com/llbxg/hundun/wiki/Systems#differential)
 * Utils
-    * `Solver`
-    * `RK4`
-    * `Runge2`
-    * `TU`
+    * [Numerical methods - Solver](https://github.com/llbxg/hundun/wiki/Dynamical-Systems#solver)
+    * [The (classical) Runge–Kutta method](https://github.com/llbxg/hundun/wiki/Dynamical-Systems#rk4)
 
 ## Utils
 * `Solver`
