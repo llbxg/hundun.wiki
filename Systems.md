@@ -1,7 +1,8 @@
+You can create maps and equations by using `Difference` and `Differential` and analyze the created instance.
 
-* `DynamicalSystems`
-* `Difference`
-* `Differential`
+* [`DynamicalSystems`]
+* [`Difference`]
+* [`Differential`]
 
 ## `DynamicalSystems`
 ### `__init__`
@@ -190,3 +191,8 @@ def _solve(self, t, u, *, h=0.01, solver=_RK4, f=None, **params):
 [classmethod]: https://img.shields.io/badge/classmethod-9cb?style=plastic
 [property]: https://img.shields.io/badge/property-pink?style=plastic
 [abstractmethod]: https://img.shields.io/badge/abstractmethod-purple?style=plastic
+
+
+[`DynamicalSystems`]:https://github.com/llbxg/hundun/wiki/Systems#dynamicalsystems
+[`Difference`]: https://github.com/llbxg/hundun/wiki/Systems#difference
+[`Differential`]: https://github.com/llbxg/hundun/wiki/Systems#differential
