@@ -15,3 +15,20 @@ You can create maps and equations by using `Difference` and `Differential` and a
 * `RK4`
 * `Runge2`
 * `TU`
+
+### `Solver`
+
+### `RK4`
+
+### `Runge2`
+
+### `TU`
+
+It is a class that inherits `NamedTuple`. 
+It has time `t` and variables `u`.
+
+```python
+class TU(_NamedTuple):
+    t: float
+    u: _np.ndarray
+```
