@@ -43,5 +43,8 @@ The hundun wiki is still **under construction.**
     * [Lorenz equation](https://github.com/llbxg/hundun/wiki/Equations#lorenz)
     * [Henon map](https://github.com/llbxg/hundun/wiki/Equations#henon)
     * [Logistic map](https://github.com/llbxg/hundun/wiki/Equations#logistic)
+* [Chaos Synchronization](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization)
+    * [Synchronization class](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#synchronization)
+    * [Oneway coupling](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#coupling_oneway)
 * Utils
     * [Drawing](https://github.com/llbxg/hundun/wiki/Drawing)

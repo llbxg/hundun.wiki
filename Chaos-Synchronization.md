@@ -1,7 +1,7 @@
 Analyze chaos synchronization.
 
-* `Synchronization`
-* `coupling_oneway`
+* [`Synchronization`](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#synchronization)
+* [`coupling_oneway`](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#coupling_oneway)
 
 ### `Synchronization`
 
@@ -14,7 +14,7 @@ In many papers, they are referred to as Drive and Response, but in this library 
 In addition to taking `t` and `u` as arguments, methods can receive data. Any name is available.
 
 #### Example
-An example of class inheritance is shown with an [example]() using `coupling_oneway`.
+An example of class inheritance is shown with an [example](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#example-1) using `coupling_oneway`.
 
 <br>
 

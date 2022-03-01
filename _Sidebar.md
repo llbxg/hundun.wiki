@@ -53,11 +53,17 @@
 <details>
 <summary><a href="https://github.com/llbxg/hundun/wiki/Equations">Equations</a></summary>
 
- * [Lorenz equation](https://github.com/llbxg/hundun/wiki/Equations#lorenz)
- * [Henon map](https://github.com/llbxg/hundun/wiki/Equations#henon)
- * [Logistic map](https://github.com/llbxg/hundun/wiki/Equations#logistic)
+* [Lorenz equation](https://github.com/llbxg/hundun/wiki/Equations#lorenz)
+* [Henon map](https://github.com/llbxg/hundun/wiki/Equations#henon)
+* [Logistic map](https://github.com/llbxg/hundun/wiki/Equations#logistic)
 </details>
 
+<details>
+<summary><a href="https://github.com/llbxg/hundun/wiki/Equations">Chaos Synchronization</a></summary>
+
+* [Synchronization class](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#synchronization)
+* [Oneway coupling](https://github.com/llbxg/hundun/wiki/Chaos-Synchronization#coupling_oneway) 
+</details>
 
 <details>
 <summary>Utils</summary>
