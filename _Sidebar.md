@@ -64,4 +64,11 @@
 
 * [Drawing](https://github.com/llbxg/hundun/wiki/Drawing)
 </details>
-    
+
+
+<details open>
+<summary>URLs</summary>
+
+* [Repository](https://github.com/llbxg/hundun)
+* [PyPI](https://pypi.org/project/hundun/)
+</details>
