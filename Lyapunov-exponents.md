@@ -18,13 +18,13 @@ See the example for usage.
 * les: `Tuple(float)`
 
 #### Examples
-* Example - `Difference`
-    * Logistic map (1)
-    * Logistic map (2)
-    * Henon map (1)
-    * Henon map (2)
-* Example - `Differential` 
-    * Lorenz equation
+* [Example - `Difference`](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#difference)
+    * [Logistic map (1)](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#logistic-map-1)
+    * [Logistic map (2)](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#logistic-map-2)
+    * [Henon map (1)](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#henon-map-1)
+    * [Henon map (2)](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#henon-map-2)
+* [Example - `Differential`](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#differential)
+    * [Lorenz equation](https://github.com/llbxg/hundun/wiki/Lyapunov-exponents#lorenz-equation)
 
 ##### [`Difference`]
 Jacobin is always required because it is calculated on the QR base. (In the case of 1-dim, a different method is used instead of QR-based to speed up the calculation.)
