@@ -4,9 +4,7 @@ Calculate the dimension of the strange attractor **directly**.
 * [`calc_dimension_information`](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_information)
 * [`calc_dimension_correlation`](https://github.com/llbxg/hundun/wiki/Calculate-the-generalized-dimension#calc_dimension_correlation)
 
-## `calc_dimension_capacity`
-
-![dev](https://img.shields.io/badge/in_dev_branch-blue)
+## `calc_dimension_capacity` <a href='https://github.com/llbxg/hundun/blob/c0ac348f32df16e6158ef333b0e866323e27732d/hundun/exploration/_box3.py#L257'><img src='https://img.shields.io/badge/source-black'></a>
 
 Calculate the **capacity dimension** from the time series `u_seq`. It supports up to 3 dim.   
 The more data, the better the result, because the dimensions are estimated directly from the time series data.   
@@ -56,9 +54,7 @@ print(D_0)
 ![img:dimension_capacity](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/dimension_capacity.png)
 
 
-## `calc_dimension_information`
-
-![dev](https://img.shields.io/badge/in_dev_branch-blue)
+## `calc_dimension_information` <a href='https://github.com/llbxg/hundun/blob/c0ac348f32df16e6158ef333b0e866323e27732d/hundun/exploration/_box3.py#L270'><img src='https://img.shields.io/badge/source-black'></a>
 
 Calculate the **information dimension** from the time series `u_seq`. It supports up to 3 dim.   
 The more data, the better the result, because the dimensions are estimated directly from the time series data.   
@@ -109,9 +105,8 @@ print(D_1)
 ![img:dimension_information](https://raw.githubusercontent.com/wiki/llbxg/hundun/image/dimension_information.png)
 
 
-## `calc_dimension_correlation`
+## `calc_dimension_correlation` <a href='https://github.com/llbxg/hundun/blob/c0ac348f32df16e6158ef333b0e866323e27732d/hundun/exploration/_box3.py#L283'><img src='https://img.shields.io/badge/source-black'></a>
 
-![dev](https://img.shields.io/badge/in_dev_branch-blue)
 
 Calculate the **correlation dimension** from the time series `u_seq`. 
 There are no dimensional restrictions.   
